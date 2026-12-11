@@ -2,25 +2,17 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="iPhone"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADbElEQVR42u3dyVITURiGYTvFBQDqCkhA3QABRcIUy8uXeaqSkL0J1xEXrKjKxNCk/3Oed4lJc/r0m+/7T1hYtNu/PwDDmBsMBnYBQ6nZApADagWSA+SAWoHkADlADpg5IDkAckCtQHKAHCAHzByQHCAH1AokB0AOkANmDkgOkANqBZID5AA5YOYAJAfIAbUCyQFyYLa1YguOj/+M+qd2+1fOO1Nsb+9ke/MnJ8fTvOzoqE0OWlAkbzleoEW2ihRbWz/yudvT05PXX+Tw8MhphRnlXoccqZmRlR81ZvBj5MzRbH5P+w7Pzk7Lu/jBwSE5Ejdj6DN+zXvJkYIZEx/tm1wkKFn/VXZ//2Ca15yfn41/Tap7mOxAOvGJTmPGlK+c+LvIkaYZOfuRY63s7e2/7F0XF+dZlUuCyTH+Eb7MjGneO/73kgPkyDI2MgyPvGaOd7jZlPYzo1pptfYqdR1yvCuXlxfWoFaeze5u622vdnV1mXyzOK0gAznGfJSzXQk53rtTyrummSPNE2ySY4eZA+RAtrVyc3NdqZC/vr7a2fkpOapOeQ8pgcevVkAOmDminCoT2FjJgYzluL29CXdltZJ4wqsVqBWQAzBzmDkkB8gBtaJWJAfIAXIgMMXa2re4q7+7+1v9RTabW+SgRWqKxJMjnBZxFSlWV78GWm6ncxe9yDc3mwZSZoS/i5o9dS+Osnj+zNFofKn+Ku/vO+lt/cbGpuRAVALIkWRshLgv/135LKn45qsVkANqRa1IDpAD5ICZA8FmjjlP6JH19SdfZne7HXuiVoaYMfQnaoUZT35edn44yoY0Q37kLsc0zz5nP8wcMHM4ykoOkANqpWS63c7EebPU06xaqbofszJDrQT2wzfo5BjuATMcZR1lJQfIAbWiViQHyAFywMwBMwfUCtQKZvR9uVqBWgE5YOaAmUNygBxQK2pFcoAcj9TrjSS3vvr3JTkwkmJx8XOIhfZ6/1La95WVulqBmcNHLcV7KRYWPgXa1n6/F92M5eUVyZH7ziaw/mDJETdCImpdzM9/jPtBfHjoV3+RS0vLUY+yoeWAmQPkQMXwV1lIDpADagWSA+QAOWDmgOQAOaBWAMkBcoAcMHNAcoAcUCuQHCAHyAGYOSA5QA6oFUgOkAPkgJkDkgPkANQKJAfIgbfkPzZHkEWAUuTnAAAAAElFTkSuQmCC">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="iPhone"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#000000"><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADbElEQVR42u3dyVITURiGYTvFBQDqCkhA3QABRcIUy8uXeaqSkL0J1xEXrKjKxNCk/3Oed4lJc/r0m+/7T1hYtNu/PwDDmBsMBnYBQ6nZApADagWSA+SAWoHkADlADpg5IDkAckCtQHKAHCAHzByQHCAH1AokB0AOkANmDkgOkANqBZID5AA5YOYAJAfIAbUCyQFyYLa1YguOj/+M+qd2+1fOO1Nsb+9ke/MnJ8fTvOzoqE0OWlAkbzleoEW2ihRbWz/yudvT05PXX+Tw8MhphRnlXoccqZmRlR81ZvBj5MzRbH5P+w7Pzk7Lu/jBwSE5Ejdj6DN+zXvJkYIZEx/tm1wkKFn/VXZ//2Ca15yfn41/Tap7mOxAOvGJTmPGlK+c+LvIkaYZOfuRY63s7e2/7F0XF+dZlUuCyTH+Eb7MjGneO/73kgPkyDI2MgyPvGaOd7jZlPYzo1pptfYqdR1yvCuXlxfWoFaeze5u622vdnV1mXyzOK0gAznGfJSzXQk53rtTyrummSPNE2ySY4eZA+RAtrVyc3NdqZC/vr7a2fkpOapOeQ8pgcevVkAOmDminCoT2FjJgYzluL29CXdltZJ4wqsVqBWQAzBzmDkkB8gBtaJWJAfIAXIgMMXa2re4q7+7+1v9RTabW+SgRWqKxJMjnBZxFSlWV78GWm6ncxe9yDc3mwZSZoS/i5o9dS+Osnj+zNFofKn+Ku/vO+lt/cbGpuRAVALIkWRshLgv/135LKn45qsVkANqRa1IDpAD5ICZA8FmjjlP6JH19SdfZne7HXuiVoaYMfQnaoUZT35edn44yoY0Q37kLsc0zz5nP8wcMHM4ykoOkANqpWS63c7EebPU06xaqbofszJDrQT2wzfo5BjuATMcZR1lJQfIAbWiViQHyAFywMwBMwfUCtQKZvR9uVqBWgE5YOaAmUNygBxQK2pFcoAcj9TrjSS3vvr3JTkwkmJx8XOIhfZ6/1La95WVulqBmcNHLcV7KRYWPgXa1n6/F92M5eUVyZH7ziaw/mDJETdCImpdzM9/jPtBfHjoV3+RS0vLUY+yoeWAmQPkQMXwV1lIDpADagWSA+QAOWDmgOQAOaBWAMkBcoAcMHNAcoAcUCuQHCAHyAGYOSA5QA6oFUgOkAPkgJkDkgPkANQKJAfIgbfkPzZHkEWAUuTnAAAAAElFTkSuQmCC">
 <title>Réplique iPhone</title>
 <style>
-:root{--bg:#e4e5ea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000}}
-:root[data-theme="dark"]{--bg:#000}
-html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;height:100%;background:var(--bg);display:grid;place-items:center;overflow:hidden;font-family:-apple-system,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.phone{position:relative;aspect-ratio:1188/2576;width:min(100vw,440px,calc((100vh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))*.4612));width:min(100vw,440px,calc((100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))*.4612));container-type:inline-size;overflow:hidden;background:#000;color:#fff}
-@media (min-width:500px) and (min-height:700px){.phone{border-radius:48px;box-shadow:0 0 0 10px #121214,0 24px 60px rgba(0,0,0,.45)}}
-/* app installée (écran d'accueil) : plein écran, sans bandes noires */
-@media (display-mode:standalone) and (max-width:499px){
-:root{padding:0;--bg:#000}
-html{background:#000}
-body{position:fixed;inset:0;height:auto;background:#000;overscroll-behavior:none}
-.phone{width:max(100vw,calc(100vh*.4612));width:max(100vw,calc(100lvh*.4612));border-radius:0;box-shadow:none}
-.sb{display:none}
-}
+:root{--bg:#000;box-sizing:border-box}
+html{height:100%;height:100dvh;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;height:100%;height:100dvh;background:#000;overflow:hidden;overscroll-behavior:none;font-family:-apple-system,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.phone{position:fixed;inset:0;width:100vw;width:100dvw;height:100vh;height:100dvh;container-type:inline-size;overflow:hidden;background:#000;color:#fff}
+@media (min-width:600px) and (min-height:700px){body{display:grid;place-items:center}.phone{position:relative;inset:auto;aspect-ratio:1188/2576;width:min(100vw,440px,calc((100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))*.4612));height:auto;border-radius:48px;box-shadow:0 0 0 10px #121214,0 24px 60px rgba(0,0,0,.45)}}
+/* plein écran par défaut (voir .phone ci-dessus, y compris en mode standalone) */
 .im{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .home,.lock,.pad,.sb{position:absolute;inset:0}
 /* verrouillé */
@@ -656,6 +648,12 @@ $("#save").addEventListener("click",()=>{
   $("#cfg").classList.remove("on");psStart();
 });
 
+// Plein écran immersif : dès le 1er toucher, tentative de plein écran natif (Android/desktop ; Safari iPhone ne l'autorise pas, voir écran d'accueil)
+function goFull(){try{if(!document.fullscreenElement&&document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}}
+addEventListener("pointerdown",goFull,{once:true});
+addEventListener("touchstart",goFull,{once:true,passive:true});
+// Manifest généré : ouverture en plein écran quand la web app est ajoutée à l'écran d'accueil (Android)
+try{const mf={name:"iPhone",short_name:"iPhone",display:"fullscreen",orientation:"portrait",background_color:"#000000",theme_color:"#000000",start_url:location.href};const l=document.createElement("link");l.rel="manifest";l.href=URL.createObjectURL(new Blob([JSON.stringify(mf)],{type:"application/json"}));document.head.appendChild(l)}catch(e){}
 applyLang();renderMot();loadShots();setInterval(tick,1000);addEventListener("resize",tick);galInit();nzInit();psUi();psStart();
 </script>
 </body>
