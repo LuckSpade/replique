@@ -36,13 +36,13 @@ body{margin:0;height:100%;height:100dvh;background:#000;overflow:hidden;overscro
 .pad .k{width:20.55%;aspect-ratio:1;border-radius:50%;transition:background .35s}
 .pad .k:active{background:rgba(255,255,255,.38);transition:none}
 .pad .tx{width:22%;height:4.5%;top:89.7%}
-/* indicateur discret délai écoulé : la touche 8 s'éclaircit légèrement et les points du code se grisent */
-.pad .k[data-k="8"]{transition:background 1.4s}
-.ready .pad .k[data-k="8"]{background:rgba(255,255,255,.14)}
-.ready .pad .k[data-k="8"]:active{background:rgba(255,255,255,.38)}
-#dots span{transition:background 1.4s}
-.ready #dots span{background:rgba(255,255,255,.16)}
-.ready #dots span.on{background:#fff}
+/* indicateur discret délai écoulé : la touche 8 s'éclaircit légèrement et les points du code se grisent.
+   Le fondu lent ne s'applique qu'à l'apparition de l'indicateur, jamais à la frappe (instantanée). */
+.ready .pad .k[data-k="8"]{background:rgba(255,255,255,.14);transition:background .3s}
+.ready .pad .k[data-k="8"]:active{background:rgba(255,255,255,.38);transition:none}
+.ready #dots span{background:rgba(255,255,255,.16);transition:background .3s}
+#dots span.on{background:#fff;transition:none}
+.ready #dots span.on{background:#fff;transition:none}
 .pad-on .sbl{visibility:hidden}
 .car{font-size:4.1cqw;font-weight:500}
 .phone:not(.locked) .car{display:none}
