@@ -29,11 +29,11 @@ body{margin:0;height:100%;height:100dvh;background:#000;overflow:hidden;overscro
 .phone.pad-on .pad{opacity:1;pointer-events:auto}
 #dots{position:absolute;inset:0}
 #dots.shake{animation:sh .45s}
-#dots span{position:absolute;width:3.2%;aspect-ratio:1;box-sizing:border-box;border:.3cqw solid #fff;border-radius:50%}
+#dots span{position:absolute;width:3.2%;height:1.48%;transform:translate(-50%,-50%);box-sizing:border-box;border:.3cqw solid #fff;border-radius:50%}
 #dots span.on{background:#fff}
 @keyframes sh{0%,100%{transform:translateX(0)}15%{transform:translateX(-4cqw)}35%{transform:translateX(3.4cqw)}55%{transform:translateX(-2.4cqw)}75%{transform:translateX(1.6cqw)}}
 .pad button{position:absolute;border:0;padding:0;background:transparent;color:transparent;font:inherit;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
-.pad .k{width:20.55%;aspect-ratio:1;border-radius:50%;mix-blend-mode:difference;transition:background .18s ease-out}
+.pad .k{width:20.55%;height:9.47%;transform:translate(-50%,-50%);border-radius:50%;mix-blend-mode:difference;transition:background .18s ease-out}
 /* touche appuyée comme sur iPhone : cercle clair, chiffre et lettres inversés en noir (difference) */
 .pad .k.press{background:rgba(255,255,255,.85);mix-blend-mode:difference;transition:none}
 .ready .pad .k[data-k="8"].press{background:rgba(255,255,255,.85);mix-blend-mode:difference;transition:none}
@@ -45,7 +45,21 @@ body{margin:0;height:100%;height:100dvh;background:#000;overflow:hidden;overscro
 .ready #dots span{background:rgba(255,255,255,.16);transition:background .3s}
 #dots span.on{background:#fff;transition:none}
 .ready #dots span.on{background:#fff;transition:none}
-.pad-on .sbl{visibility:hidden}
+/* accueil */
+.home{z-index:1}
+#cal{position:absolute;left:53.45%;top:9.2%;width:15.57%;height:7.18%;border-radius:22.4%;background:#fff;display:none}
+#cal span{position:absolute;left:0;right:0;text-align:center;transform:translateY(-50%)}
+#cw{top:22%;font-size:3.8cqw;font-weight:600;color:#ff3b30}
+#cd{top:62%;font-size:10.4cqw;font-weight:300;color:#000;line-height:1}
+.bd{position:absolute;width:6.06%;aspect-ratio:1;border-radius:50%;background:#eb4b46;display:grid;place-items:center;transform:translate(-50%,-50%);font-size:4.7cqw;font-weight:500;line-height:1}
+#hz{position:absolute;left:20%;width:60%;bottom:0;height:4.5%;z-index:9}
+.phone.locked #hz{pointer-events:none}
+/* barre d’état */
+.sb{z-index:6;pointer-events:none;font-weight:600}
+.sbl,.sbr{position:absolute;top:3.14%;transform:translateY(-50%);display:flex;align-items:center;font-size:4.4cqw}
+.sbl{left:11.8%;gap:1.4cqw}
+.sbr{right:8.9%;gap:2.2cqw}
+.phone.pad-on .sbl{visibility:hidden}
 .car{font-size:4.1cqw;font-weight:500}
 .phone:not(.locked) .car{display:none}
 .phone.locked .tm,.phone.locked .fo{display:none}
@@ -86,10 +100,10 @@ body{margin:0;height:100%;height:100dvh;background:#000;overflow:hidden;overscro
 .tt{position:absolute;color:#fff;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;font-weight:400;line-height:1;text-shadow:0 0 .6cqw rgba(0,0,0,.18)}
 .en .tt.fl{display:flex;align-items:center;gap:1.2cqw}
 .fi{width:3.4cqw;height:auto}
-.mi{position:absolute;width:15.57%;aspect-ratio:1;border-radius:22.4%;display:block;pointer-events:none}
+.mi{position:absolute;width:15.57%;height:7.18%;border-radius:22.4%;display:block;pointer-events:none}
 #mw .tt{max-width:21cqw;overflow:hidden;text-overflow:ellipsis;font-size:3.2cqw}
 #motW[hidden]{display:none}
-#mu{position:absolute;z-index:2;left:76.4%;top:89.2%;width:15.57%;aspect-ratio:1;border:0;padding:0;background:transparent}
+#mu{position:absolute;z-index:2;left:76.4%;top:89.2%;width:15.57%;height:7.18%;border:0;padding:0;background:transparent}
 .mus{position:absolute;inset:0;z-index:15;display:flex;flex-direction:column;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 13cqw) 8cqw 0;background:linear-gradient(#6b2f45,#1b1016 75%);color:#fff;border-radius:12cqw;opacity:0;visibility:hidden;transform:scale(.2);transform-origin:84% 92%;transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility 0s .38s}
 .mus.on{opacity:1;visibility:visible;transform:none;border-radius:0;transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility 0s}
 .grab{width:10cqw;height:1.3cqw;border-radius:9cqw;background:#fff6;margin-bottom:9cqw}
@@ -114,7 +128,7 @@ body{margin:0;height:100%;height:100dvh;background:#000;overflow:hidden;overscro
 .c-home .home>.im:not(.cu),.c-lock #lock>.im:not(.cu),.c-pad #pad>.im:not(.cu){display:none!important}
 .c-home #hl,.c-lock #dtw,.c-lock #bgw{display:none}
 #gpw{position:absolute;inset:0;pointer-events:none}
-#gp{position:absolute;z-index:2;left:7.79%;top:43.09%;width:15.57%;aspect-ratio:1;border:0;padding:0;border-radius:22.4%;background:#fff;overflow:hidden;pointer-events:auto}
+#gp{position:absolute;z-index:2;left:7.79%;top:43.09%;width:15.57%;height:7.18%;border:0;padding:0;border-radius:22.4%;background:#fff;overflow:hidden;pointer-events:auto}
 #gp svg{width:100%;height:100%;display:block}
 .gl{position:absolute;inset:0;z-index:15;display:flex;flex-direction:column;background:#000;color:#fff;border-radius:12cqw;opacity:0;visibility:hidden;transform:scale(.2);transform-origin:38% 69%;transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility 0s .38s}
 .gl.on{opacity:1;visibility:visible;transform:none;border-radius:0;transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility 0s}
@@ -133,7 +147,7 @@ body{margin:0;height:100%;height:100dvh;background:#000;overflow:hidden;overscro
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 
-#nzb{position:absolute;z-index:2;left:7.79%;top:20.5%;width:15.57%;aspect-ratio:1;border:0;padding:0;background:transparent}
+#nzb{position:absolute;z-index:2;left:7.79%;top:20.5%;width:15.57%;height:7.18%;border:0;padding:0;background:transparent}
 .nz{position:absolute;inset:0;z-index:15;transform-origin:15.6% 24.1%;display:flex;flex-direction:column;background:#000;color:#fff;border-radius:12cqw;opacity:0;visibility:hidden;transform:scale(.2);transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility 0s .38s}
 .nz.on{opacity:1;visibility:visible;transform:none;border-radius:0;transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility 0s}
 .n-on .sb{z-index:16;color:#fff}
@@ -319,10 +333,10 @@ function applyLang(){
 }
 
 /* points et touches posés sur la capture du clavier */
-$("#dots").innerHTML=[0,1,2,3].map(i=>`<span style="left:${P(594+(i-1.5)*102.5-19,1188)};top:${P(607,2576)}"></span>`).join("");
+$("#dots").innerHTML=[0,1,2,3].map(i=>`<span style="left:${P(594+(i-1.5)*102.5,1188)};top:${P(626,2576)}"></span>`).join("");
 let kh="";
-for(let k=1;k<=9;k++){const c=(k-1)%3,r=Math.floor((k-1)/3);kh+=`<button class="k" data-k="${k}" style="left:${P([285,594,903][c]-122,1188)};top:${P([1025,1323,1622][r]-122,2576)}"></button>`}
-kh+=`<button class="k" data-k="0" style="left:${P(594-122,1188)};top:${P(1920-122,2576)}"></button>`;
+for(let k=1;k<=9;k++){const c=(k-1)%3,r=Math.floor((k-1)/3);kh+=`<button class="k" data-k="${k}" style="left:${P([285,594,903][c],1188)};top:${P([1025,1323,1622][r],2576)}"></button>`}
+kh+=`<button class="k" data-k="0" style="left:${P(594,1188)};top:${P(1920,2576)}"></button>`;
 kh+=`<button class="tx" id="urg" style="left:13%"></button><button class="tx" id="del" style="left:65.1%"></button>`;
 $("#keys").innerHTML=kh;
 
