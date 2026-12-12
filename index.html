@@ -14,6 +14,8 @@ body{margin:0;height:100%;height:100dvh;background:#000;overflow:hidden;overscro
 .phone{position:fixed;inset:0;width:100vw;width:100dvw;height:100vh;height:100dvh;container-type:inline-size;overflow:hidden;background:#000;color:#fff}
 @media (min-width:600px) and (min-height:700px){body{display:grid;place-items:center}.phone{position:relative;inset:auto;aspect-ratio:1188/2576;width:min(100vw,440px,calc((100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))*.4612));height:auto;border-radius:48px;box-shadow:0 0 0 10px #121214,0 24px 60px rgba(0,0,0,.45)}}
 @media (display-mode:standalone){.sb{display:none}}
+/* iOS écran d'accueil : 100dvh est plus court que l'écran (bande noire en bas), 100vh = plein écran */
+@media (display-mode:standalone) and (max-width:599px),(display-mode:fullscreen) and (max-width:599px){html,body{height:100vh}.phone{height:100vh}}
 /* plein écran par défaut (voir .phone ci-dessus, y compris en mode standalone) */
 .im{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .home,.lock,.pad,.sb{position:absolute;inset:0}
